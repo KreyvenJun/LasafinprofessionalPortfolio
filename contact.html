@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K-portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">K-Portfolio</div>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Contact Hero -->
+  <section class="page-hero contact-hero">
+    <div class="container">
+      <h1>Get In Touch</h1>
+      <p>Let's discuss your project and create something amazing</p>
+    </div>
+  </section>
+
+  <!-- Contact Content -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-content">
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <h2>Contact Information</h2>
+          <p>Have a question or ready to start your project? Feel free to reach out!</p>
+
+          <div class="info-items">
+            <div class="info-item">
+              <div class="info-icon">📧</div>
+              <div>
+                <h4>Email</h4>
+                <p><a href="kreyvenlasafin@gmail.com">kreyvenlasafin@gmail.com</a></p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">📞</div>
+              <div>
+                <h4>Phone</h4>
+                <p><a href="tel:+1234567890">+63 966 0576200</a></p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">📍</div>
+              <div>
+                <h4>Location</h4>
+                <p>Maribong, Lambunao, Iloilo</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">🕐</div>
+              <div>
+                <h4>Business Hours</h4>
+                <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-section">
+            <h3>Connect With Me</h3>
+            <div class="social-links-grid">
+              <a href="https://www.facebook.com/kreyvenjun.lasafin" class="social-link">
+                <span class="social-icon-large">Facebook</span>
+              </a>
+              <a href="https://github.com/KreyvenJun" class="social-link">
+                <span class="social-icon-large">GitHub</span>
+              </a>
+              <a href="https://www.instagram.com/kryvn_jn/" class="social-link">
+                <span class="social-icon-large">Instagram</span>
+              </a>
+              <a href="https://x.com/KreyvenL76922" class="social-link">
+                <span class="social-icon-large">Twitter</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrapper">
+          <h2>Send Me a Message</h2>
+          <form class="contact-form">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="Kreyven Jun Lasafin" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="kreyvenlasafin@gmail.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="09123456789">
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <input type="text" id="subject" name="subject" placeholder="Tell me about your project" required>
+            </div>
+
+            <div class="form-group">
+              <label for="project-type">Project Type</label>
+              <select id="project-type" name="project-type">
+                <option value="">Select a project type</option>
+                <option value="web-design">Web Design</option>
+                <option value="web-development">Web Development</option>
+                <option value="redesign">Website Redesign</option>
+                <option value="branding">Branding</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="budget">Budget Range</label>
+              <select id="budget" name="budget">
+                <option value="">Select a budget range</option>
+                <option value="under-5k">Under $5,000</option>
+                <option value="5k-10k">$5,000 - $10,000</option>
+                <option value="10k-25k">$10,000 - $25,000</option>
+                <option value="above-25k">Above $25,000</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="6" placeholder="Tell me more about your project..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+            <p class="form-note">I'll get back to you within 24 hours.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section">
+    <div class="container">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h3>What is your typical project timeline?</h3>
+          <p>Most projects take between 2-8 weeks depending on complexity. I'll provide a detailed timeline during our initial consultation.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Do you offer maintenance and support?</h3>
+          <p>Yes! I offer ongoing maintenance packages to keep your website secure, updated, and performing optimally.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Can you work with existing websites?</h3>
+          <p>Absolutely. I can redesign, rebuild, or improve existing websites to better meet your goals.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>What's your design process?</h3>
+          <p>I follow a collaborative process: Discovery → Design → Development → Testing → Launch → Support.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Do you use any specific technologies?</h3>
+          <p>I work with modern, industry-standard technologies including HTML5, CSS3, JavaScript, React and more.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>How do you handle revisions?</h3>
+          <p>I include revision rounds in all projects. We'll work together until you're completely satisfied with the result.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Kreyven Jun Lasafin. All rights reserved.</p>
+      <p>Designed & Developed</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    if (menuToggle) {
+      menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('mobile-active');
+      });
+
+      // Close menu when a link is clicked
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('mobile-active');
+        });
+      });
+    }
+
+    // Form submission handling
+    const contactForm = document.querySelector('.contact-form');
+    
+    if (contactForm) {
+      contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Thank you for your message! I will get back to you within 24 hours.');
+        contactForm.reset();
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K-portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">K-Portfolio</div>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Welcome to My Portfolio</h1>
+        <p class="tagline">Professional Web Designer & Developer</p>
+        <p class="description">I create beautiful, responsive websites that help businesses grow and engage with their customers.</p>
+        <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+      </div>
+
+      <div class="hero-image">
+        <!-- Profile frame: click to enlarge -->
+        <div class="profile-frame" id="profileFrame">
+          <img src="images/profile.png" alt="Your Name" class="profile-image">
+        </div>
+        <div class="image-decor"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+      <img src="images/profile.png" alt="Your Name Large" id="lightboxImage">
+    </div>
+  </div>
+
+  <!-- Recent Work Section -->
+  <section class="recent-work">
+    <div class="container">
+      <h2>Recent Projects</h2>
+      <div class="portfolio-grid">
+          <div class="portfolio-item">
+            <div class="portfolio-image" style="background-image: url('images/1simpleweb.png'); background-size: cover; background-position: center;"></div>
+            <div class="portfolio-info">
+              <h3>My Simple Portfolio</h3>
+              <p>This portfolio highlights my work, projects, and learning experiences. I focus on creating simple, meaningful, and well-designed outputs. Explore my projects and see how I continue to grow and improve.</p>
+            </div>
+          </div>
+
+        <div class="portfolio-item">
+          <div class="portfolio-image" style="background-image: url('images/2calculator.png'); background-size: cover; background-position: center;"></div>
+          <div class="portfolio-info">
+            <h3>Web Calculator</h3>
+            <p>A basic calculator application that performs essential arithmetic operations such as addition, subtraction, multiplication, and division. Designed with a clean interface for easy use.</p>
+          </div>
+        </div>
+
+        <div class="portfolio-item">
+          <div class="portfolio-image" style="background-image: url('images/4k-dea.png'); background-size: cover; background-position: center;"></div>
+          <div class="portfolio-info">
+            <h3>K-dea Web</h3>
+            <p>A simple portfolio that displays my projects, ideas, and achievements. Each piece represents my learning journey and personal growth.</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 2rem;">
+        <a href="portfolio.html" class="btn btn-primary">View All Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Preview -->
+  <section class="services-preview">
+    <div class="container">
+      <h2>What I Offer</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🎨</div>
+          <h3>Web Design</h3>
+          <p>Stunning, user-friendly designs</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">💻</div>
+          <h3>Web Development</h3>
+          <p>Responsive and fast websites</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">📱</div>
+          <h3>Mobile Responsive</h3>
+          <p>Perfect on all devices</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🔍</div>
+          <h3>SEO Optimized</h3>
+          <p>Increase your visibility</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Ready to Start Your Project?</h2>
+      <p>Let's create something amazing together</p>
+      <a href="contact.html" class="btn btn-primary">Contact Me Today</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Kreyven Jun Lasafin. All rights reserved.</p>
+      <p>Designed & Developed</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    if (menuToggle) {
+      menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('mobile-active');
+      });
+
+      // Close menu when a link is clicked
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('mobile-active');
+        });
+      });
+    }
+
+    // Profile lightbox
+    const profileFrame = document.getElementById('profileFrame');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const lightboxClose = document.getElementById('lightboxClose');
+
+    if (profileFrame && lightbox) {
+      profileFrame.addEventListener('click', () => {
+        const img = profileFrame.querySelector('img');
+        lightboxImage.src = img.src;
+        lightbox.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      });
+
+      const closeLightbox = () => {
+        lightbox.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      };
+
+      lightboxClose.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+    }
+  </script>
+</body>
+</html>

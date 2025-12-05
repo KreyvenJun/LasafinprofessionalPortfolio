@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K-portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">K-Portfolio</div>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- About Hero -->
+  <section class="page-hero about-hero">
+    <div class="container">
+      <h1>About Me</h1>
+      <p>Learn more about who I am and what I do</p>
+    </div>
+  </section>
+
+  <!-- About Content -->
+  <section class="about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <h2>Professional Web Designer & Developer</h2>
+          <p>With over 5 years of experience in web design and development, I specialize in creating stunning digital experiences. I'm passionate about combining beautiful design with functional code to deliver exceptional results.</p>
+          <p>I work with modern technologies and stay updated with the latest design trends to ensure your project stands out in today's competitive market.</p>
+          <p>My goal is to help businesses grow through innovative web solutions that are not only visually appealing but also highly functional and user-friendly.</p>
+        </div>
+        <div class="about-image">
+          <img src="images/profile.png" alt="Kreyven Jun Lasafin" class="about-profile-image">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills-section">
+    <div class="container">
+      <h2>My Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Frontend Development</h3>
+          <div class="skill-items">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">React</span>
+          </div>
+        </div>
+
+        <div class="skill-box">
+          <h3>Design Tools</h3>
+          <div class="skill-items">
+            <span class="skill-tag">Figma</span>
+            <span class="skill-tag">Adobe XD</span>
+            <span class="skill-tag">Photoshop</span>
+            <span class="skill-tag">Illustrator</span>
+          </div>
+        </div>
+
+        <div class="skill-box">
+          <h3>Backend & CMS</h3>
+          <div class="skill-items">
+            <span class="skill-tag">PHP</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">Node.js</span>
+          </div>
+        </div>
+
+        <div class="skill-box">
+          <h3>Other Skills</h3>
+          <div class="skill-items">
+            <span class="skill-tag">Responsive Design</span>
+            <span class="skill-tag">UI/UX Design</span>
+            <span class="skill-tag">Git</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="experience-section">
+    <div class="container">
+      <h2>Experience & Education</h2>
+      
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Senior Web Designer</h3>
+            <p class="timeline-date">2025 - Present</p>
+            <p>Leading design and development of web projects for Fortune 500 companies. Managing a team of 3 designers.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Web Developer</h3>
+            <p class="timeline-date">2023 - 2025</p>
+            <p>Developed and maintained websites for various clients. Focused on responsive design and performance optimization.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Junior Web Designer</h3>
+            <p class="timeline-date">2020 - 2023</p>
+            <p>Started career as a junior designer, learning design principles and web development fundamentals.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Bachelor of Science in Information and Communications Technology</h3>
+            <p class="timeline-date">2020</p>
+            <p>Graduated from University with focus on web development and digital design.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>150+</h3>
+          <p>Projects Completed</p>
+        </div>
+        <div class="stat-card">
+          <h3>100+</h3>
+          <p>Happy Clients</p>
+        </div>
+        <div class="stat-card">
+          <h3>5+</h3>
+          <p>Years Experience</p>
+        </div>
+        <div class="stat-card">
+          <h3>15+</h3>
+          <p>Awards Won</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Let's Work Together</h2>
+      <p>I'm always interested in hearing about new projects and opportunities.</p>
+      <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Kreyven Jun Lasafin. All rights reserved.</p>
+      <p>Designed & Developed</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    if (menuToggle) {
+      menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('mobile-active');
+      });
+
+      // Close menu when a link is clicked
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('mobile-active');
+        });
+      });
+    }
+  </script>
+</body>
+</html>

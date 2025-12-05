@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K-portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">K-Portfolio</div>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Portfolio Hero -->
+  <section class="page-hero portfolio-hero">
+    <div class="container">
+      <h1>My Portfolio</h1>
+      <p>Showcasing my best work and projects</p>
+    </div>
+  </section>
+
+  <!-- Filter Section -->
+  <section class="filter-section">
+    <div class="container">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="web">Web Design</button>
+        <button class="filter-btn" data-filter="app">App Design</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Grid -->
+  <section class="portfolio-section">
+    <div class="container">
+      <div class="portfolio-grid">
+        <!-- Project 1 -->
+        <div class="portfolio-item" data-category="web">
+          <div class="portfolio-image" style="background-image: url('images/1simpleweb.png'); background-size: cover; background-position: center;"></div>
+          <div class="portfolio-info">
+            <h3>My Simple Portfolio</h3>
+            <p class="category">Web Design</p>
+            <p>This portfolio highlights my work, projects, and learning experiences. I focus on creating simple, meaningful, and well-designed outputs. Explore my projects and see how I continue to grow and improve.</p>
+            <a href="https://lasafin3page-web.netlify.app/" class="portfolio-link">View Project →</a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="portfolio-item" data-category="web">
+          <div class="portfolio-image" style="background-image: url('images/2calculator.png'); background-size: cover; background-position: center;"></div>
+          <div class="portfolio-info">
+            <h3>Web Calculator</h3>
+            <p class="category">Web Design</p>
+            <p>A basic calculator application that performs essential arithmetic operations such as addition, subtraction, multiplication, and division. Designed with a clean interface for easy use.</p>
+            <a href="https://lasafincalculator.netlify.app/" class="portfolio-link">View Project →</a>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="portfolio-item" data-category="app">
+          <div class="portfolio-image" style="background-image: url('images/3mobileapp.png'); background-size: cover; background-position: center;"></div>
+          <div class="portfolio-info">
+            <h3>Mobile App Landing Page</h3>
+            <p class="category">App Design</p>
+            <p>Engaging landing page designed to drive app downloads. Features smooth animations.</p>
+            <a href="https://dribbble.com/tags/app-landing-page" class="portfolio-link">View Project →</a>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="portfolio-item" data-category="web">
+          <div class="portfolio-image" style="background-image: url('images/4k-dea.png'); background-size: cover; background-position: center;"></div>
+          <div class="portfolio-info">
+            <h3>K-dea Web</h3>
+            <p class="category">Web Design</p>
+            <p>A simple portfolio that displays my projects, ideas, and achievements. Each piece represents my learning journey and personal growth.</p>
+            <a href="https://portfoliowebst.netlify.app/" class="portfolio-link">View Project →</a>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="portfolio-item" data-category="branding">
+          <div class="portfolio-image" style="background-image: url('images/5branding.png'); background-size: cover; background-position: center;"></div>
+          <div class="portfolio-info">
+            <h3>Brand Identity Design</h3>
+            <p class="category">Branding</p>
+            <p>Complete brand identity including logo, color palette, and brand guidelines.</p>
+            <a href="https://musemind.agency/blog/elements-of-branding-identity-in-design" class="portfolio-link">View Project →</a>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="portfolio-item" data-category="web">
+          <div class="portfolio-image" style="background-image: url('images/6blog.png'); background-size: cover; background-position: center;"></div>
+          <div class="portfolio-info">
+            <h3>Blog Platform</h3>
+            <p class="category">Web Design</p>
+            <p>Content-focused website with beautiful typography and optimized for readability.</p>
+            <a href="https://www.marketermilk.com/blog/best-blog-designs" class="portfolio-link">View Project →</a>
+          </div>
+        </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Interested in Working Together?</h2>
+      <p>Let's discuss your project and see how I can help.</p>
+      <a href="contact.html" class="btn btn-primary">Start a Project</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Kreyven Jun Lasafin. All rights reserved.</p>
+      <p>Designed & Developed</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    if (menuToggle) {
+      menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('mobile-active');
+      });
+
+      // Close menu when a link is clicked
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('mobile-active');
+        });
+      });
+    }
+
+    // Portfolio Filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filterValue = btn.getAttribute('data-filter');
+
+        portfolioItems.forEach(item => {
+          if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+            item.style.display = 'block';
+            setTimeout(() => {
+              item.style.opacity = '1';
+            }, 10);
+          } else {
+            item.style.opacity = '0';
+            setTimeout(() => {
+              item.style.display = 'none';
+            }, 300);
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
